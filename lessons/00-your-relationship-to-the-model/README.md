@@ -47,7 +47,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 
 ## Your ladder
 
-- **Before this role:** [Staff Machine Learning Engineer](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning)
+- **Before this role:** [Computer Vision Engineer](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning), [Recommendation Systems Engineer](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning), [Robotics ML Engineer](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning), [Staff Machine Learning Engineer](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning)
 - **After this role:** this is the top of this ladder. Growth from here usually means moving across to a sibling org's senior roles.
 
 ## Scenario: One model upgrade, six orgs
